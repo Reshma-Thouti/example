@@ -1,0 +1,13 @@
+/* *{
+  background-color: rgb(158, 78, 78);  
+} */
+h1{
+    color:rgb(234, 215, 186)
+}
+#box{
+    background-color: cadetblue;
+}
+.heading{
+    color: brown;
+    text-transform:capitalize;
+}
